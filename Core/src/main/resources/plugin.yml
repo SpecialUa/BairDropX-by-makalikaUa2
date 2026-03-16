@@ -1,0 +1,25 @@
+name: BAirDropX
+version: '${project.version}'
+main: org.by1337.bairx.BAirDropX
+api-version: '1.16'
+depend:
+  - BLib
+  - WorldGuard
+  - WorldEdit
+softdepend:
+  - DecentHolograms
+commands:
+  bairdropx:
+    aliases:
+      - bairx
+      - bair
+      - airdrop
+    permission: bair
+    usage: /bair
+permissions:
+  bair:
+    description: Разрешение на использование базовой команды плагина
+    default: true
+  bair.*:
+    description: Полный доступ ко всем командам BAirDropX
+    default: op
